@@ -34,6 +34,8 @@ packages:
   - "!themes/idphoto"
   - "!themes/zkey"
   - "!themes/zexplorer"
+  - "!themes/smartremotetv"
+  - "!themes/lichviet"
 
 # Keep a single copy of these across the workspace so that themes/plugins
 # never bundle their own React against the site-runtime's React.
