@@ -1,7 +1,12 @@
 packages:
   - "apps/*"
   - "packages/*"
-  - "themes/*"
+  # Only the built-in themes. Every other themes/<name> is a private product
+  # theme (gitignored, see .gitignore) and must stay OUT of the workspace — see
+  # the note below — so list built-ins explicitly instead of globbing themes/*.
+  - "themes/default"
+  - "themes/magazine"
+  - "themes/market"
   - "plugins/*"
   # Private products, kept out of the workspace on purpose.
   #
@@ -16,26 +21,10 @@ packages:
   # inside their own directory (`pnpm install --ignore-workspace`), resolving
   # this repo's SDKs through `link:` rather than `workspace:*`. Nothing about
   # them is special any more, which is the point.
-  - "!themes/z-soft"
-  - "!themes/medical"
   - "!plugins/medical"
-  - "!themes/cafe"
   - "!plugins/cafe"
-  - "!themes/mapcar"
   - "!plugins/mapcar-ads"
   - "!plugins/mapcar-maps"
-  - "!themes/z-fnb"
-  - "!themes/backhere"
-  - "!themes/paynote"
-  - "!themes/fruitquest"
-  - "!themes/smartcleanup"
-  - "!themes/pdfhanko"
-  - "!themes/photoslim"
-  - "!themes/idphoto"
-  - "!themes/zkey"
-  - "!themes/zexplorer"
-  - "!themes/smartremotetv"
-  - "!themes/lichviet"
 
 # Keep a single copy of these across the workspace so that themes/plugins
 # never bundle their own React against the site-runtime's React.
