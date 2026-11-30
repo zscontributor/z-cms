@@ -69,51 +69,20 @@ z-cms-portal.html
 .packages/
 z-soft-page-2027.html
 zsoft-wordpress-theme-mockup
-# Private theme — z-soft company site only; shipped via marketplace, never public.
-themes/z-soft/
 
-# Private medical product — built locally and shipped through marketplace review,
+# Themes: only the three built-in themes are public source. Every other
+# directory under themes/ is a private product theme (shipped as a signed
+# package through the marketplace, never as source), so ignore by default —
+# a new private theme needs no entry here. To publish a new built-in theme,
+# add a `!themes/<name>/` line below AND list it in pnpm-workspace.yaml.
+themes/*
+!themes/default/
+!themes/magazine/
+!themes/market/
+
+# Private plugins — built locally and shipped through marketplace review,
 # never published as source to the public repository.
-themes/medical/
 plugins/medical/
-
-# Private cafe product — same arrangement as medical: built here, signed here,
-# distributed through the marketplace, never public as source.
-themes/cafe/
 plugins/cafe/
-
-# Private theme and ad plugin — the mapcar.z-cloud.com.vn product site only;
-# same arrangement as the products above.
-themes/mapcar/
 plugins/mapcar-ads/
 plugins/mapcar-maps/
-
-# Private theme — the z-fnb.com product site only.
-themes/z-fnb/
-
-# Private theme — the backhere.z-cloud.com.vn product site only.
-themes/backhere/
-
-# Private theme — the paynote.z-cloud.com.vn product site only.
-themes/paynote/
-
-# Private theme — the fruitquest.z-cloud.com.vn product site (kids game) only.
-themes/fruitquest/
-
-# Private theme — the smartcleanup.z-cloud.com.vn product site only.
-themes/smartcleanup/
-
-# Private theme — the pdfhanko.z-cloud.com.vn product site only.
-themes/pdfhanko/
-
-# Private theme — the photoslim.z-cloud.com.vn product site only.
-themes/photoslim/
-
-# Private theme — the idphoto.z-cloud.com.vn product site only.
-themes/idphoto/
-
-# Private theme — the zkey.z-cloud.com.vn product site only.
-themes/zkey/
-
-# Private theme — the zexplorer.z-cloud.com.vn product site only.
-themes/zexplorer/
